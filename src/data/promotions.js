@@ -9,8 +9,8 @@ export const source = {
 };
 
 export const outcome = {
-  "entitled": 109,
-  "notEntitled": 249,
+  "entitled": 110,
+  "notEntitled": 248,
   "tbc": 0
 };
 
@@ -18,12 +18,12 @@ export const outcomeSlices = [
   {
     "key": "yes",
     "name": "مستوفي",
-    "value": 109
+    "value": 110
   },
   {
     "key": "no",
     "name": "غير مستوفي",
-    "value": 249
+    "value": 248
   }
 ];
 
@@ -35,15 +35,15 @@ export const blockers = [
   },
   {
     "label": "المجمع الوظيفي",
-    "count": 56
+    "count": 55
   },
   {
     "label": "الساعات التدريبية",
-    "count": 36
+    "count": 35
   },
   {
     "label": "تجاوز السقف الوظيفي",
-    "count": 34
+    "count": 32
   },
   {
     "label": "الالتحاق بالوزارة خلال 2026",
@@ -64,6 +64,10 @@ export const blockers = [
   {
     "label": "جزاء أو إنذار كتابي",
     "count": 2
+  },
+  {
+    "label": "إجازة بدون راتب",
+    "count": 1
   }
 ];
 
@@ -71,20 +75,20 @@ export const blockers = [
 export const criteria = [
   {
     "label": "المدة المطلوبة",
-    "met": 132,
-    "notMet": 226,
+    "met": 134,
+    "notMet": 224,
     "open": 0
   },
   {
     "label": "تجاوز السقف الوظيفي",
-    "met": 322,
-    "notMet": 36,
+    "met": 326,
+    "notMet": 32,
     "open": 0
   },
   {
     "label": "الساعات التدريبية",
-    "met": 322,
-    "notMet": 36,
+    "met": 323,
+    "notMet": 35,
     "open": 0
   },
   {
@@ -123,11 +127,11 @@ export const grades = [
   {
     "grade": "3",
     "headcount": 65,
-    "yes": 25,
-    "no": 40,
+    "yes": 26,
+    "no": 39,
     "tbc": 0,
-    "meanBasic": 75.44,
-    "meanTotal": 161.28
+    "meanBasic": 75.15,
+    "meanTotal": 158.65
   },
   {
     "grade": "4",
@@ -182,8 +186,8 @@ export const categories = [
   },
   {
     "label": "D.3",
-    "yes": 25,
-    "no": 40,
+    "yes": 26,
+    "no": 39,
     "tbc": 0
   },
   {
@@ -215,8 +219,8 @@ export const categories = [
 export const orgTypes = [
   {
     "label": "قطاع",
-    "yes": 46,
-    "no": 102,
+    "yes": 47,
+    "no": 101,
     "tbc": 0
   },
   {
@@ -269,6 +273,13 @@ export const units = [
     "total": 15
   },
   {
+    "unit": "قطاع شؤون مجلس التعاون",
+    "yes": 5,
+    "no": 7,
+    "tbc": 0,
+    "total": 12
+  },
+  {
     "unit": "قطاع الاتصال",
     "yes": 5,
     "no": 3,
@@ -302,13 +313,6 @@ export const units = [
     "no": 9,
     "tbc": 0,
     "total": 13
-  },
-  {
-    "unit": "قطاع شؤون مجلس التعاون",
-    "yes": 4,
-    "no": 8,
-    "tbc": 0,
-    "total": 12
   },
   {
     "unit": "قطاع الشؤون الآسيوية والمحيط الهادي",
@@ -563,8 +567,8 @@ export const yearsSince = [];
 export const appraisal = [
   {
     "label": "ممتاز",
-    "yes": 73,
-    "no": 148,
+    "yes": 74,
+    "no": 147,
     "tbc": 0
   },
   {
@@ -597,27 +601,27 @@ export const appraisal = [
 export const expectedYear = [
   {
     "year": "2026",
-    "count": 116
+    "count": 115
   },
   {
     "year": "2027",
-    "count": 41
+    "count": 42
   },
   {
     "year": "2028",
-    "count": 113
+    "count": 114
   },
   {
     "year": "2029",
-    "count": 55
+    "count": 54
   },
   {
     "year": "2030",
-    "count": 22
+    "count": 21
   },
   {
     "year": "2031",
-    "count": 9
+    "count": 10
   },
   {
     "year": "2032",
@@ -626,14 +630,14 @@ export const expectedYear = [
 ];
 
 export const pay = {
-  "entitledCount": 109,
-  "basicSum": 15609.54,
-  "basicMean": 72.32,
-  "basicMedian": 74,
+  "entitledCount": 110,
+  "basicSum": 15702.5,
+  "basicMean": 72.28,
+  "basicMedian": 73.5,
   "basicMin": 43,
   "basicMax": 151,
-  "totalSum": 15609.54,
-  "totalMean": 143.21,
+  "totalSum": 15702.5,
+  "totalMean": 142.75,
   "totalMedian": 104.92,
   "totalMin": 37.46,
   "totalMax": 550.08,
@@ -644,7 +648,7 @@ export const pay = {
     },
     {
       "label": "51–150",
-      "count": 65
+      "count": 66
     },
     {
       "label": "151–300",
