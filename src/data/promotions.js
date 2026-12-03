@@ -9,8 +9,8 @@ export const source = {
 };
 
 export const outcome = {
-  "entitled": 110,
-  "notEntitled": 248,
+  "entitled": 109,
+  "notEntitled": 249,
   "tbc": 0
 };
 
@@ -18,12 +18,12 @@ export const outcomeSlices = [
   {
     "key": "yes",
     "name": "مستوفي",
-    "value": 110
+    "value": 109
   },
   {
     "key": "no",
     "name": "غير مستوفي",
-    "value": 248
+    "value": 249
   }
 ];
 
@@ -31,7 +31,7 @@ export const outcomeSlices = [
 export const blockers = [
   {
     "label": "المدة المطلوبة",
-    "count": 224
+    "count": 225
   },
   {
     "label": "المجمع الوظيفي",
@@ -75,8 +75,8 @@ export const blockers = [
 export const criteria = [
   {
     "label": "المدة المطلوبة",
-    "met": 134,
-    "notMet": 224,
+    "met": 133,
+    "notMet": 225,
     "open": 0
   },
   {
@@ -118,11 +118,11 @@ export const grades = [
   {
     "grade": "2",
     "headcount": 88,
-    "yes": 53,
-    "no": 35,
+    "yes": 52,
+    "no": 36,
     "tbc": 0,
-    "meanBasic": 70.68,
-    "meanTotal": 153.55
+    "meanBasic": 69.81,
+    "meanTotal": 152.16
   },
   {
     "grade": "3",
@@ -180,8 +180,8 @@ export const categories = [
   },
   {
     "label": "D.2",
-    "yes": 53,
-    "no": 35,
+    "yes": 52,
+    "no": 36,
     "tbc": 0
   },
   {
@@ -237,8 +237,8 @@ export const orgTypes = [
   },
   {
     "label": "بعثة",
-    "yes": 22,
-    "no": 55,
+    "yes": 21,
+    "no": 56,
     "tbc": 0
   },
   {
@@ -511,13 +511,6 @@ export const units = [
     "total": 2
   },
   {
-    "unit": "بعثة برلين",
-    "yes": 1,
-    "no": 1,
-    "tbc": 0,
-    "total": 2
-  },
-  {
     "unit": "بعثة بكين",
     "yes": 1,
     "no": 1,
@@ -579,8 +572,8 @@ export const appraisal = [
   },
   {
     "label": "جيد",
-    "yes": 6,
-    "no": 9,
+    "yes": 5,
+    "no": 10,
     "tbc": 0
   },
   {
@@ -630,14 +623,14 @@ export const expectedYear = [
 ];
 
 export const pay = {
-  "entitledCount": 110,
-  "basicSum": 15702.5,
-  "basicMean": 72.28,
-  "basicMedian": 73.5,
+  "entitledCount": 109,
+  "basicSum": 15476.58,
+  "basicMean": 71.88,
+  "basicMedian": 73,
   "basicMin": 43,
   "basicMax": 151,
-  "totalSum": 15702.5,
-  "totalMean": 142.75,
+  "totalSum": 15476.58,
+  "totalMean": 141.99,
   "totalMedian": 104.92,
   "totalMin": 37.46,
   "totalMax": 550.08,
@@ -652,7 +645,7 @@ export const pay = {
     },
     {
       "label": "151–300",
-      "count": 22
+      "count": 21
     },
     {
       "label": "301–500",
